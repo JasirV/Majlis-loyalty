@@ -3,25 +3,74 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-background: #faf7f2;
+  --color-foreground: #1a1410;
+  --color-surface: #ffffff;
+  --color-gold: #c9a961;
+  --color-gold-soft: #e0c68f;
+  --color-gold-strong: #a8894a;
+  --color-muted: #6b625a;
+  --color-border: #e7e0d5;
+  --color-success: #2f7d55;
+  --color-danger: #b33a3a;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
   }
-}
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-gold ring-offset-2 ring-offset-background;
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+
+  [dir="rtl"],
+  .font-arabic {
+    font-family: var(--font-noto-arabic), var(--font-inter), sans-serif;
+  }
+
+  /* Codes, references and emails stay left to right inside Arabic text. */
+  .latin {
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
 }
+
+/*
+ * Arabic typography.
+ * Cormorant Garamond has no Arabic glyphs, so headings switch to Noto Sans
+ * Arabic. Arabic letters must join, so letter spacing is removed.
+ */
+html[lang="ar"] body {
+  font-family: var(--font-noto-arabic), var(--font-inter), sans-serif;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4,
+html[lang="ar"] .font-heading {
+  font-family: var(--font-noto-arabic), var(--font-inter), sans-serif;
+}
+
+html[lang="ar"] * {
+  letter-spacing: normal;
+}
+
