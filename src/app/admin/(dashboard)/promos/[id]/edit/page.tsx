@@ -61,7 +61,7 @@ export default async function EditPromoPage({ params }: EditPromoPageProps) {
         </Link>
 
         <div className="mt-4 flex flex-wrap items-center gap-3">
-          <h1 className="text-4xl font-light leading-tight text-foreground">
+          <h1 className="text-3xl font-light leading-tight text-foreground sm:text-4xl">
             {copy.title(promo.code)}
           </h1>
           <PromoStatusBadge status={promo.status} />

@@ -9,7 +9,7 @@ export default function AdminNotFound() {
 
   return (
     <div className="mx-auto max-w-lg rounded-card border border-border bg-surface p-8 text-center shadow-card">
-      <h1 className="text-3xl font-light text-foreground">
+      <h1 className="text-2xl font-light text-foreground sm:text-3xl">
         {copy.notFoundTitle}
       </h1>
       <p className="mt-3 text-sm leading-relaxed text-muted">

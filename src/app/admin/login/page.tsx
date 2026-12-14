@@ -49,7 +49,7 @@ export default async function AdminLoginPage({
         <div className="text-center">
           <Link
             href="/"
-            className="font-heading text-2xl uppercase tracking-[0.3em] text-foreground transition hover:text-gold-strong"
+            className="font-heading text-xl uppercase tracking-[0.3em] text-foreground transition hover:text-gold-strong sm:text-2xl"
           >
             {t.common.brand}
           </Link>
@@ -59,7 +59,7 @@ export default async function AdminLoginPage({
         </div>
 
         <div className="mt-8 rounded-card border border-border bg-surface p-6 shadow-card sm:p-8">
-          <h1 className="text-3xl font-light text-foreground">
+                      <h1 className="text-2xl font-light text-foreground sm:text-3xl">
             {t.admin.login.title}
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-muted">

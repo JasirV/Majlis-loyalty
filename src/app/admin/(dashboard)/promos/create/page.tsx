@@ -37,7 +37,7 @@ export default function CreatePromoPage() {
         >
           {copy.back}
         </Link>
-        <h1 className="mt-4 text-4xl font-light leading-tight text-foreground">
+        <h1 className="mt-4 text-3xl font-light leading-tight text-foreground sm:text-4xl">
           {copy.title}
         </h1>
         <p className="mt-2 text-sm leading-relaxed text-muted">

@@ -14,7 +14,7 @@ export function StatCard({ label, value, hint, href }: StatCardProps) {
       <p className="text-[0.65rem] uppercase tracking-[0.2em] text-muted">
         {label}
       </p>
-      <p className="mt-3 font-heading text-4xl font-light leading-none tabular-nums text-foreground">
+      <p className="mt-3 font-heading text-3xl font-light leading-none tabular-nums text-foreground sm:text-4xl">
         {value.toLocaleString("en-AE")}
       </p>
       <p className="mt-2 text-xs leading-relaxed text-muted">{hint}</p>

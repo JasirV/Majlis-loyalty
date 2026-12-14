@@ -27,7 +27,7 @@ export default async function AdminPromosPage() {
           <p className="text-[0.65rem] uppercase tracking-[0.28em] text-gold-strong">
             {copy.eyebrow}
           </p>
-          <h1 className="mt-3 text-4xl font-light leading-tight text-foreground">
+          <h1 className="mt-3 text-3xl font-light leading-tight text-foreground sm:text-4xl">
             {copy.title}
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-muted">

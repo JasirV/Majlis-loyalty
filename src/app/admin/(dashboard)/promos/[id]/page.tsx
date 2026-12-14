@@ -70,7 +70,7 @@ export default async function PromoDetailPage({ params }: PromoDetailPageProps) 
             <div className="flex flex-wrap items-center gap-3">
               <h1
                 dir="ltr"
-                className="text-4xl font-light tracking-[0.04em] text-foreground"
+                className="text-3xl font-light tracking-[0.04em] text-foreground sm:text-4xl"
               >
                 {promo.code}
               </h1>
