@@ -30,6 +30,7 @@ export const ar: Dictionary = {
       count === 1 ? "عنصر واحد" : `${count} عناصر`,
     times: (count: number) =>
       count === 1 ? "مرة واحدة" : `${count} مرات`,
+    loading: "جارٍ التحميل",
   },
   home: {
     eyebrow: "مجلس",

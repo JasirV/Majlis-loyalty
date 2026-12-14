@@ -68,6 +68,20 @@ export function OrderSummary() {
     return <OrderConfirmation order={order} />;
   }
 
+  if (!isReady) {
+    return (
+      <div className={`${CARD_CLASSES} lg:sticky lg:top-8`} aria-hidden="true">
+        <div className="h-7 w-32 animate-pulse rounded bg-border/70" />
+        <div className="mt-6 space-y-3">
+          <div className="h-4 w-full animate-pulse rounded bg-border/60" />
+          <div className="h-4 w-2/3 animate-pulse rounded bg-border/60" />
+        </div>
+        <div className="mt-5 h-6 w-24 animate-pulse rounded bg-border/60" />
+        <div className="mt-6 h-12 w-full animate-pulse rounded-full bg-border/60" />
+      </div>
+    );
+  }
+
   return (
     <div className={`${CARD_CLASSES} lg:sticky lg:top-8`}>
       <h2 id="summary-heading" className="text-2xl font-medium text-foreground">

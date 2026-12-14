@@ -29,6 +29,7 @@ export const en = {
     tryAgain: "Try again",
     items: (count: number) => `${count} ${count === 1 ? "item" : "items"}`,
     times: (count: number) => `${count} ${count === 1 ? "time" : "times"}`,
+    loading: "Loading",
   },
   home: {
     eyebrow: "Majlis",
