@@ -99,7 +99,7 @@ export default async function PromoDetailPage({ params }: PromoDetailPageProps) 
       </div>
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
-        <section aria-labelledby="details-heading" className="space-y-4">
+        <section aria-labelledby="details-heading" className="order-2 space-y-4 lg:order-1">
           <h2
             id="details-heading"
             className="text-2xl font-medium text-foreground"
@@ -114,8 +114,8 @@ export default async function PromoDetailPage({ params }: PromoDetailPageProps) 
           <RedemptionHistory redemptions={redemptions} />
         </section>
 
-        <aside aria-labelledby="settings-heading">
-          <div className="rounded-card border border-border bg-surface p-6 shadow-card">
+        <aside aria-labelledby="settings-heading" className="order-1 lg:order-2">
+          <div className="rounded-card border border-border bg-surface p-5 shadow-card sm:p-6">
             <h2
               id="settings-heading"
               className="text-2xl font-medium text-foreground"
